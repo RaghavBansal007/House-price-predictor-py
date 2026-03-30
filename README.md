@@ -1,7 +1,7 @@
 # House-Price-Predictor
 Fundamentals of AI and ML Evaluated Course Project
 
-# Overview of the project
+# Overview of the project / Problem Statement
 This is a **Machine Learning system** that predicts house prices from size (sqft) using **NumPy linear regression**. The model learns pricing patterns from real data and deploys as a portable CSV file. Users can train the model, save it, and predict prices for any house size instantly.
 
 # Features
